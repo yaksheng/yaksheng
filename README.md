@@ -1,6 +1,6 @@
 # Richard Lee
 
-Singapore-based agentic AI technical lead and zero to one product engineer building production systems across software, data, payments, and hardware.
+Based in Singapore, I lead agentic AI projects and build products from zero to one across software, data, payments, and hardware.
 
 Founder of [Peasy Labs](https://peasylabs.com/), an enterprise AI engineering studio.
 
@@ -23,8 +23,10 @@ Founder of [Peasy Labs](https://peasylabs.com/), an enterprise AI engineering st
 
 ## Speaking and Recognition
 
-AWS AI Engineering Community Builder. Selected presentations include AI Summit Seoul, Amazon, Tencent, Stripe, Singapore Management University, ISCA, and the Legal Benchmarks Singapore event.
+AWS AI Engineering Community Builder.
 
-I also demonstrated MimiClaw at the OpenClaw Singapore Hardware Edition, hosted by SuperAI and OpenClaw Singapore.
+**Selected presentations:** AI Summit Seoul, Amazon, Tencent, Stripe, Singapore Management University, ISCA, Lorong AI, and Legal Benchmarks Singapore.
 
-More talks, deployments, and public evidence are available at [yaksheng.com](https://yaksheng.com/).
+**Hardware demonstration:** MimiClaw at OpenClaw Singapore Hardware Edition, hosted by SuperAI and OpenClaw Singapore.
+
+[Complete speaking record](https://github.com/yaksheng/projects/tree/main/talks) | [More work](https://yaksheng.com/)

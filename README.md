@@ -1,8 +1,12 @@
 # Richard Lee
 
-Based in Singapore, I lead agentic AI projects and build products from zero to one across software, data, payments, and hardware.
+Senior Solutions Architect at Affinidi, founded by Temasek.
 
-Founder of [Peasy Labs](https://peasylabs.com/), an enterprise AI engineering studio.
+I am an AWS AI Engineering Community Builder and speak about agent architecture, enterprise workflows, payments and applied AI.
+
+I have presented at AI Summit Seoul, Amazon, Tencent, Stripe, Singapore Management University (SMU), the Association of Chartered Certified Accountants (ACCA), the Institute of Singapore Chartered Accountants (ISCA) and Lorong AI.
+
+I have contributed insights to CNBC and The Business Times, and judge technology hackathons.
 
 [Website](https://yaksheng.com/) | [LinkedIn](https://www.linkedin.com/in/yaksheng/) | [AWS Builder Center](https://builder.aws.com/community/@yaksheng)
 

@@ -2,7 +2,7 @@
 
 Senior Solutions Architect at Affinidi, founded by Temasek.
 
-I am an AWS AI Engineering Community Builder and speak about agent architecture, enterprise workflows, payments and applied AI.
+I am an AWS AI Engineering Community Builder and speak about agent architecture, enterprise workflows, payments, identity management and applied AI.
 
 I have presented at AI Summit Seoul, Amazon, Tencent, Stripe, Singapore Management University (SMU), the Association of Chartered Certified Accountants (ACCA), the Institute of Singapore Chartered Accountants (ISCA) and Lorong AI.
 
